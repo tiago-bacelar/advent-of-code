@@ -1,0 +1,113 @@
+cabal-version: 2.2
+
+-- This file has been generated from package.yaml by hpack version 0.37.0.
+--
+-- see: https://github.com/sol/hpack
+
+name:           advent-of-code
+version:        0.1.0.0
+description:    Please see the README on GitHub at <https://github.com/tiago-bacelar/advent-of-code#readme>
+homepage:       https://github.com/tiago-bacelar/advent-of-code#readme
+bug-reports:    https://github.com/tiago-bacelar/advent-of-code/issues
+author:         Tiago Bacelar
+maintainer:     pereira.migueltiago@gmail.com
+copyright:      2025 Tiago Bacelar
+license:        BSD-3-Clause
+license-file:   LICENSE
+build-type:     Simple
+extra-source-files:
+    README.md
+    CHANGELOG.md
+
+source-repository head
+  type: git
+  location: https://github.com/tiago-bacelar/advent-of-code
+
+library
+  exposed-modules:
+      Day
+      Utils
+      Y2022.Day10
+      Y2022.Day7
+      Y2022.Day8
+      Y2022.Day9
+      Y2023.Day1
+      Y2024.Day1
+      Y2024.Day10
+      Y2024.Day11
+      Y2024.Day12
+      Y2024.Day13
+      Y2024.Day14
+      Y2024.Day15
+      Y2024.Day16
+      Y2024.Day17
+      Y2024.Day18
+      Y2024.Day19
+      Y2024.Day2
+      Y2024.Day20
+      Y2024.Day21
+      Y2024.Day22
+      Y2024.Day23
+      Y2024.Day24
+      Y2024.Day25
+      Y2024.Day3
+      Y2024.Day4
+      Y2024.Day5
+      Y2024.Day6
+      Y2024.Day7
+      Y2024.Day8
+      Y2024.Day9
+      Y2025.Day1
+      Y2025.Day10
+      Y2025.Day11
+      Y2025.Day12
+      Y2025.Day2
+      Y2025.Day3
+      Y2025.Day4
+      Y2025.Day5
+      Y2025.Day6
+      Y2025.Day7
+      Y2025.Day8
+      Y2025.Day9
+  other-modules:
+      Paths_advent_of_code
+  autogen-modules:
+      Paths_advent_of_code
+  hs-source-dirs:
+      src
+  ghc-options: -Wcompat -Widentities -Wincomplete-record-updates -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-missing-export-lists -Wno-missing-signatures -Wno-compat-unqualified-imports -Wno-unused-matches -Wno-incomplete-patterns -Wno-x-partial
+  build-depends:
+      MIP
+    , MemoTrie
+    , PSQueue
+    , base >=4.7 && <5
+    , containers
+    , cp-lib
+    , ghc
+    , regex-tdfa
+    , scientific
+    , vector
+  default-language: Haskell2010
+
+executable advent-of-code-exe
+  main-is: Main.hs
+  other-modules:
+      Paths_advent_of_code
+  autogen-modules:
+      Paths_advent_of_code
+  hs-source-dirs:
+      app
+  ghc-options: -Wcompat -Widentities -Wincomplete-record-updates -Wmissing-home-modules -Wpartial-fields -Wredundant-constraints -Wno-missing-export-lists -Wno-missing-signatures -Wno-compat-unqualified-imports -Wno-unused-matches -Wno-incomplete-patterns -Wno-x-partial -threaded -rtsopts -with-rtsopts=-N
+  build-depends:
+      MIP
+    , MemoTrie
+    , PSQueue
+    , advent-of-code
+    , base >=4.7 && <5
+    , containers
+    , cp-lib
+    , ghc
+    , regex-tdfa
+    , scientific
+    , vector
+  default-language: Haskell2010
